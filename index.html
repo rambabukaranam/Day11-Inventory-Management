@@ -1,0 +1,121 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventory Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>📦 Inventory Management System</h1>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Total Products</h3>
+<p id="totalProducts">0</p>
+</div>
+
+<div class="card">
+<h3>Total Stock</h3>
+<p id="totalStock">0</p>
+</div>
+
+<div class="card">
+<h3>Low Stock</h3>
+<p id="lowStock">0</p>
+</div>
+
+<div class="card">
+<h3>Inventory Value</h3>
+<p id="inventoryValue">₹0</p>
+</div>
+
+</div>
+
+<!-- Form -->
+
+<div class="form-section">
+
+<input type="text" id="productId" placeholder="Product ID">
+
+<input type="text" id="productName" placeholder="Product Name">
+
+<select id="category">
+<option value="">Category</option>
+<option>Stationery</option>
+<option>Electronics</option>
+<option>Books</option>
+<option>Furniture</option>
+</select>
+
+<input type="number" id="price" placeholder="Price">
+
+<input type="number" id="stock" placeholder="Stock Quantity">
+
+<input type="text" id="supplier" placeholder="Supplier Name">
+
+<input type="date" id="purchaseDate">
+
+<input type="text" id="image" placeholder="Product Image URL">
+
+<button onclick="addProduct()">Add Product</button>
+
+</div>
+
+<!-- Search -->
+
+<div class="search-section">
+
+<input
+type="text"
+id="search"
+placeholder="Search Product"
+onkeyup="searchProducts()">
+
+<button onclick="exportCSV()">
+Export CSV
+</button>
+
+</div>
+
+<!-- Table -->
+
+<table>
+
+<thead>
+
+<tr>
+<th>Image</th>
+<th>ID</th>
+<th>Name</th>
+<th>Category</th>
+<th>Price</th>
+<th>Stock</th>
+<th>Supplier</th>
+<th>Purchase Date</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+<tbody id="productTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
